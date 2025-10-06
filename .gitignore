@@ -1,0 +1,3 @@
+node_modules/
+creature_database.db
+.env
